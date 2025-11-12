@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Atelier Pixel Art</title>
+    <style>
+        /* Conteneur principal */
+        .container {
+            width: 320px;
+            height: 320px;
+            border: 4px solid black;
+            position: relative; /* C'est crucial pour que les pixels absolus soient positionnés par rapport à ce conteneur */
+            background-color: white; /* Fond blanc pour mieux voir les pixels */
+        }
+
+        /* Style de base pour chaque pixel */
+        .pixels {
+            width: 40px;
+            height: 40px;
+            position: absolute; /* Les pixels sont retirés du flux normal */
+        }
+
+       
+
+        /* Pixel bleu en haut à gauche (position 0,0) */
+        .pixel-blue-1 {
+            top: 0px;
+            left: 0px;
+            background-color: #0773f7;
+        }
+
+        /* Pixel jaune à côté (position 0,40) */
+        .pixel-yellow-1 {
+            top: 0px;
+            left: 40px;
+            background-color: #eaf707;
+        }
+
+        /* Pixel bleu en bas à droite (position 280,280) */
+        .pixel-blue-2 {
+            top: 280px;
+            left: 280px;
+            background-color: #0773f7;
+        }
+
+        /* Ajoute autant de classes .pixel-... que nécessaire pour chaque pixel du modèle */
+    </style>
+</head>
+<body>
+
+    <!-- Conteneur principal -->
+    <div class="container">
+        <!-- Pixels individuels -->
+        <div class="pixels pixel-blue-1"></div>
+        <div class="pixels pixel-yellow-1"></div>
+        <div class="pixels pixel-blue-2"></div>
+
+        <!-- Ajoute ici tous les autres pixels du modèle -->
+        <!-- Ligne 0 (top: 0px) -->
+       <div class="pixels" style="top: 0px; left: 80px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 0px; left: 120px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 0px; left: 160px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 0px; left: 200px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 0px; left: 240px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 0px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left:120px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left:160px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left:40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left: 80px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 40px; left: 200px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 40px; left: 240px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 40px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 80px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 80px; left: 40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 80px; left: 80px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 80px; left: 120px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 80px; left: 160px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 80px; left: 200px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 80px; left: 240px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 80px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 120px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 120px; left: 40px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 120px; left: 80px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 120px; left: 120px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 120px; left: 160px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 120px; left: 200px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 120px; left: 240px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 120px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 160px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 160px; left: 40px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left:80px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left: 120px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left: 160px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left: 200px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left: 240px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 160px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 80px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 200px; left: 120px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 200px; left: 160px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 200px; left: 200px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 200px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 240px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 200px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 80px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 120px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 240px; left: 160px; background-color: #eaf707;"></div>
+       <div class="pixels" style="top: 240px; left: 200px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 240px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 240px; left: 280px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 0px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 40px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 80px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 120px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 160px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left:200px; background-color: #0773f7;"></div>
+       <div class="pixels" style="top: 280px; left: 240px; background-color: #0773f7;"></div>
+       
+    </div>
+
+</body>
+</html>
